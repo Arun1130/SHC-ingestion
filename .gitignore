@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# secrets and local config
+.env
+.env.*
+!.env.example
+
+# runtime data (patient data must never be committed)
+data/*
+!data/.gitkeep
+output/*
+!output/.gitkeep
+
+# logs
+*.log
+npm-debug.log*
+
+# test coverage
+coverage/
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
